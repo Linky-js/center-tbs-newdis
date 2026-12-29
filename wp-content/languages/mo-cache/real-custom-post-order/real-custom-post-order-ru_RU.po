@@ -1,0 +1,71 @@
+# Copyright (C) 2023 devowl.io
+# This file is distributed under the same license as the Real Custom Post Order plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: n/a\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/src\n"
+"POT-Creation-Date: n/a\n"
+"PO-Revision-Date: 2023-06-01 11:33+0000\n"
+"Last-Translator: Jan Karres <jan.karres@devowl.io>\n"
+"Language-Team: Russian (formal) <https://translate.devowl.io/projects/"
+"wordpress-real-custom-post-order-backend-php/develop/ru@formal/>\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Generator: Weblate 4.16.4\n"
+
+#. Plugin Name of the plugin
+msgid "Real Custom Post Order"
+msgstr "Real Custom Post Order"
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+msgid "https://devowl.io"
+msgstr "https://devowl.io"
+
+#. Description of the plugin
+msgid ""
+"Custom post order for posts, pages, WooCommerce products and custom post "
+"types using drag and drop. Simple and intuitive sorting of your content!"
+msgstr ""
+"Перетаскивайте записи пользователя, страницы, товары WooCommerce и "
+"пользовательские типы записей. Простая и интуитивно понятная сортировка "
+"вашего контента!"
+
+#. Author of the plugin
+msgid "devowl.io"
+msgstr "devowl.io"
+
+#: inc/AdInitiator.php:53
+msgid "Drag & Drop your posts and pages"
+msgstr "Перетягивайте ваши посты и страницы"
+
+#: inc/AdInitiator.php:54
+msgid ""
+"A custom order of posts – whether it’s a post order, a custom page order, a "
+"custom product order, or a custom post type order – can help you organize "
+"your content in a more intuitive way that helps you find your content more "
+"simply and quickly."
+msgstr ""
+"Пользовательская сортировка – сортировка записей, страниц, товаров или "
+"произвольных записей может помочь вам организовать контент более интуитивно "
+"понятным способом, а также поможет вам искать его проще и быстрее."
+
+#: inc/sortable/AbstractSortable.php:50
+msgid "Sequence array not valid."
+msgstr "Последовательность недопустима."
+
+#: inc/sortable/AbstractSortable.php:55
+msgid "Sequence value not a number."
+msgstr "Значение последовательности не является числом."
+
+#: inc/view/PostScreenSettings.php:38
+msgid "Custom order for this list table"
+msgstr "Сортировка пользователя для этого списка"
+
+#: inc/view/PostScreenSettings.php:47
+msgid "Enabled"
+msgstr "Включить"

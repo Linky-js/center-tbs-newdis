@@ -1,0 +1,36 @@
+# Secrets and local config
+.env
+wp-config.php
+wp-config.production.php
+
+# Database dumps and hosting backups
+dump/*.sql
+dump/*.sql.gz
+*.sql
+*.sql.gz
+_backup/
+*.zip
+*.tgz
+*.tar
+*.gz
+
+# Heavy media and generated files
+wp-content/uploads/
+wp-content/webp-express/
+wp-content/cache/
+wp-content/upgrade/
+wp-content/upgrade-temp-backup/
+wp-content/w3tc-config/
+wp-content/litespeed/
+wp-content/updraft/
+wp-content/backups-dup-lite/
+wp-content/debug.log
+.cache/
+cgi-bin/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log

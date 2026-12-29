@@ -1,0 +1,10 @@
+# IDE/редакторы
+.vscode/
+.idea/
+
+# Системные файлы ОС
+.DS_Store
+Thumbs.db
+
+# SFTP конфиг
+sftp.json

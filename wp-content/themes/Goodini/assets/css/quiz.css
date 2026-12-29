@@ -1,0 +1,839 @@
+#opros {
+
+    color: var(--dark);
+
+}
+
+#opros .questionnaire{
+
+    position: relative;
+
+    background: #fff;
+
+    box-shadow: 0 20px 30px rgba(0, 0, 0, 0.35);
+
+    border-radius: 10px;
+
+    max-width: 1000px;
+
+    margin: 0 auto;
+
+}
+
+#opros .header h2{
+
+    font-size: 2.5rem;
+
+}
+
+#opros .subheader{
+
+}
+
+#opros .desc{
+
+    margin-bottom: 4rem;
+
+}
+
+#opros .img{
+
+    margin-right: -2rem;
+
+    border-top-left-radius: 10px;
+
+    border-bottom-left-radius: 10px;
+
+    overflow: hidden;
+
+    height: 100%;
+
+    background-size: cover;
+
+    background-position: center;
+
+}
+
+#opros .js-message {
+
+    position: absolute;
+
+    bottom: 4.5rem;
+
+    color: red;
+
+    font-weight: var(--f1wb);
+
+}
+
+#opros .requisites {
+
+    position: absolute;
+
+    bottom: 1vw;
+
+    left: 0;
+
+    width: 100%;
+
+    font-size: 0.7rem;
+
+    opacity: 0.5;
+
+}
+
+#opros .blockquote {
+
+}
+
+#opros .blockquote .text {
+
+    position: relative;
+
+    background: #fff;
+
+    color: var(--color-gray);
+
+    padding: 2rem;
+
+    margin-bottom: 2rem;
+
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+
+    font-family: 'PT Serif',sans-serif;
+
+    font-style: italic;
+
+    border-radius: 5px;
+
+}
+
+#opros .blockquote .text::before {
+
+    content: "";
+
+    position: absolute;
+
+    bottom: -1rem;
+
+    right: 3rem;
+
+	width: 0;
+
+	height: 0;
+
+	border-style: solid;
+
+    border-width: 1rem 2rem 0rem 1rem;
+
+	border-color: #fff transparent transparent transparent;
+
+}
+
+#opros .blockquote .autor {
+
+    width: 180px;
+
+    margin: 0 0 0 auto;
+
+    text-align: center;
+
+}
+
+#opros .blockquote .avatar {
+
+    max-width: 100px;
+
+    margin: 0 auto;
+
+}
+
+#opros .blockquote .name {
+
+    margin-top: 1rem;
+
+    font-weight: bold;
+
+}
+
+#opros .blockquote .position {
+
+    font-size: 0.9rem;
+
+}
+
+#opros .slides {
+
+    position: relative;
+
+    overflow: hidden;
+
+}
+
+#opros .slide {
+
+    -webkit-transform: translate(0, 200%);
+
+    transform: translate(0, 200%);
+
+    position: absolute;
+
+    opacity: 0;
+
+    padding: 3rem;
+
+}
+
+#opros .slide:first-child {
+
+    padding: 0rem;
+
+}
+
+#opros .slide.current {
+
+    -webkit-transform: translate(0, 0);
+
+    transform: translate(0, 0);
+
+    opacity: 1;
+
+    position: static
+
+}
+
+#opros .slide-num {
+
+    font-size: 0.9rem;
+
+    margin-bottom: 0.5rem;
+
+    position: absolute;
+
+    top: 1rem;
+
+    left: 1rem;
+
+}
+
+#opros .slide-line {
+
+    position: relative;
+
+    font-size: 0.8rem;
+
+}
+
+#opros .slide-line .line {
+
+    position: absolute;
+
+    top: 1.2rem;
+
+    left: 0;
+
+    height: 4px;
+
+    background: linear-gradient(20deg, #cbdd33, #00c124);
+
+}
+
+#opros .slide-head {
+
+    font-size: 1.5rem;
+
+    font-weight: bold;
+
+    overflow: hidden;
+
+    margin-top: 2rem;
+
+    line-height: 1.3;
+
+}
+
+#opros .slide-desc{
+
+    margin: 2rem 0;
+
+}
+
+#opros .main{
+
+    padding: 3rem;
+
+    background: #fff;
+
+    border-top-right-radius: 10px;
+
+    border-bottom-right-radius: 10px;
+
+}
+
+#opros .radio-li{
+
+	position: relative;
+
+    padding: 7px 0;
+
+    cursor: pointer;
+
+}
+
+#opros .radio-li input[type=radio]{
+
+	position: absolute;
+
+	visibility: hidden;
+
+}
+
+#opros .radio-li label{
+
+    position: relative;
+
+    margin: 0;
+
+    padding: 0;
+
+    padding-left: 35px;
+
+    cursor: pointer;
+
+    font-weight: normal;
+
+	z-index: 9;
+
+}
+
+#opros .radio-li:hover label{
+
+	color: var(--color);
+
+}
+
+#opros .radio-li .check{
+
+    position: absolute;
+
+    top: 7px;
+
+    left: 0;
+
+    display: inline-block;
+
+    width: 20px;
+
+    height: 20px;
+
+    content: '';
+
+    border: 2px solid var(--color);
+
+    border-radius: 50%;
+
+}
+
+#opros .radio-li .check::before {
+
+    display: block;
+
+    position: absolute;
+
+    content: '';
+
+    border-radius: 100%;
+
+    height: 8px;
+
+    width: 8px;
+
+    top: 4px;
+
+    left: 4px;
+
+    margin: auto;
+
+    transition: background 0.25s linear;
+
+    -webkit-transition: background 0.25s linear;
+
+}
+
+#opros .radio-li:hover .check,
+
+#opros .radio-li.active .check {
+
+	border: 2px solid var(--color);
+
+}
+
+#opros .radio-li.active .check::before{
+
+	background: var(--color);
+
+}
+
+#opros .radio-li.active ~ label{
+
+	color: #fff;
+
+}
+
+#opros .buttons {
+
+    position: relative;
+
+    display: flex;
+
+    width: 100%;
+
+    margin-top: 3.5rem;
+
+    align-items: center;
+
+}
+
+#opros .btn span{
+
+    background-image: none;
+
+}
+
+#opros .btn svg {
+
+    width: 2rem;
+
+    height: 2rem;
+
+    position: absolute;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    z-index: 1;
+
+}
+
+#opros .btn.next span{
+
+    padding-right: 5rem;
+
+}
+
+#opros .btn.back {
+
+    background: #fff;
+
+    color: var(--color-gray-l2);
+
+    box-shadow: 0px 5px 15px rgba(108, 118, 134, 0.3);
+
+    margin-right: 2rem;
+
+}
+
+#opros .btn.back span {
+
+    padding-left: 5rem;
+
+    padding-right: 2rem;
+
+}
+
+#opros .btn.back svg {
+
+    width: 2rem;
+
+    height: 2rem;
+
+    left: 2rem;
+
+    transform: rotate(180deg) translateY(50%);
+
+}
+
+#opros .btn.back svg {
+
+    fill: var(--color);
+
+}
+
+#opros .btn.next svg {
+
+    right: 2rem;
+
+    fill: #fff;
+
+}
+
+#opros .btn:hover svg {
+
+    fill: var(--dark);
+
+}
+
+#opros .btn.next.start svg {
+
+    margin-right: 0rem;
+
+    margin-left: 0.5rem;
+
+}
+
+
+
+#opros .finish {
+
+	height: auto;
+
+	max-height: 0px;
+
+	overflow: hidden;
+
+	opacity:0;
+
+    margin-top: 3rem;
+
+}
+
+#opros .finish.active {
+
+	opacity:1;
+
+	max-height: 1000px;
+
+    -webkit-transition: all 0.2s ease 1s;
+
+    -moz-transition: all 0.2s ease 1s;
+
+    transition: all 1.2s ease 1s;
+
+}
+
+#opros .build__list {
+
+    height: 43px;
+
+    float: left;
+
+}
+
+#opros .build__list li {
+
+    position: absolute;
+
+	opacity:0;
+
+	top: 20px;
+
+    width: 100%;
+
+    line-height: 1.2;
+
+}
+
+#opros .build__list li.active {
+
+	opacity:1;
+
+	top: 0px;
+
+    -webkit-transition: all 0.2s ease 0s;
+
+    -moz-transition: all 0.2s ease 0s;
+
+    transition: all 0.2s ease 0s;
+
+}
+
+#opros .checkmark-loader {
+
+    position: relative;
+
+    float: right;
+
+    margin-top: 2px;
+
+}
+
+#opros .checkmark-loader .loader-build {/*
+
+    position: relative;
+
+    width: 50px;
+
+    height: 50px;
+
+    border-radius: 50%;
+
+    border-width: 2px;
+
+    border-style: solid;
+
+    border-color: var(--color);
+
+    box-sizing: border-box;*/
+
+}
+
+#opros .checkmark-loader .loader-build .spinner {
+
+    position: relative;
+
+    top: 0px;
+
+    left: 0px;
+
+    box-sizing: border-box;
+
+    width: 50px;
+
+    height: 50px;
+
+    border-radius: 50%;
+
+    border-width: 3px;
+
+    border-style: solid;
+
+    border-color: transparent;
+
+    border-bottom-color: var(--color);
+
+    animation: rotate 1.5s linear 0s infinite;
+
+}
+
+#opros .checkmark {
+
+    position: absolute;
+
+    top: 0;
+
+	width: 50px;
+
+	height: 50px;
+
+	border-radius: 50%;
+
+    display: none;
+
+	stroke-width: 2;
+
+	stroke: #fff;
+
+	stroke-miterlimit: 10;
+
+	box-shadow: inset 0px 0px 0px var(--color);
+
+	animation: fill .4s ease-in-out 0s forwards;
+
+    z-index: 10;
+
+}
+
+#opros .checkmark__circle {
+
+	stroke-dasharray: 166;
+
+	stroke-dashoffset: 166;
+
+	stroke-width: 2;
+
+	stroke-miterlimit: 10;
+
+	stroke: var(--color);
+
+	fill: none;
+
+	animation: stroke 0.6s cubic-bezier(0.65, 0, 0.45, 1) forwards;
+
+}
+
+#opros .checkmark__check {
+
+	transform-origin: 50% 50%;
+
+	stroke-dasharray: 48;
+
+	stroke-dashoffset: 48;
+
+	stroke: #fff;
+
+	animation: stroke 0.3s cubic-bezier(0.65, 0, 0.45, 1) .4s forwards;
+
+}
+
+@keyframes rotate {
+
+  from {
+
+    transform: rotate(0deg);
+
+  }
+
+  to {
+
+    transform: rotate(360deg);
+
+  }
+
+}
+
+@keyframes stroke {
+
+  100% {
+
+    stroke-dashoffset: 0;
+
+  }
+
+}
+
+@keyframes scale {
+
+  0%, 100% {
+
+    transform: none;
+
+  }
+
+  50% {
+
+    transform: scale3d(1.1, 1.1, 1);
+
+  }
+
+}
+
+@keyframes fill {
+
+  100% {
+
+    box-shadow: inset 0px 0px 0px 30px var(--color);
+
+  }
+
+}
+
+#opros .checkbox li{
+
+    position: relative;
+
+}
+
+#opros .checkbox-popup{
+
+    position: absolute;
+
+    display: none;
+
+    left: 100%;
+
+    top: 0;
+
+    z-index: 100;
+
+    background: #39383a;
+
+    box-shadow: 0px 10px 20px -5px rgba(0, 0, 0, 0.2);
+
+    font-size: 0.7rem;
+
+    white-space: nowrap;
+
+    padding: 0.5rem 1rem;
+
+    color: #fff;
+
+}
+
+#opros .checkbox-popup.visible{
+
+    display: inline-block;
+
+}
+
+#opros .checkbox-popup::before{
+
+    content: "";
+
+    position: absolute;
+
+    width: 0;
+
+    height: 0;
+
+    border-style: solid;
+
+    border-width: 17px 15px 17px 0;
+
+    border-color: transparent #39383a transparent transparent;
+
+    top: 50%;
+
+    left: -15px;
+
+    transform: translateY(-50%);
+
+}
+
+#opros .checkbox-list{
+
+    position: absolute;
+
+    display: inline-block;
+
+    background: #0072a9;
+
+    padding: 0.5rem 1rem;
+
+    top: 0;
+
+    margin-left: 1rem;
+
+    cursor: pointer;
+
+}
+
+
+
+@media (max-width: 499px) {
+
+#opros .main ,
+
+#opros .slide {
+
+    padding: 1.5rem;
+
+}
+
+#opros .btn.next span{
+
+    padding-right: 4rem;
+
+}
+
+#opros .btn.back span {
+
+    padding-left: 4rem;
+
+    padding-right: 1.5rem;
+
+}
+
+#opros .btn.next svg {
+
+    right: 1rem;
+
+}
+
+#opros .btn.back svg {
+
+    left: 1rem;
+
+}
+
+}

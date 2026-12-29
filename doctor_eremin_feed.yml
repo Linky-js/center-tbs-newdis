@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<shop version="2.0" date="2026-08-24T17:43:00+03:00">
+  <name>Центр ТБС</name>
+  <company>ИП Ерёмин Иван Константинович</company>
+  <url>https://centertbs.ru/</url>
+  <picture>https://centertbs.ru/yml_logo_100x100.jpg</picture>
+  <email>callcenter@centertbs.ru</email>
+
+  <doctors>
+    <doctor id="doctor_eremin_1">
+      <name>Ерёмин Иван Константинович</name>
+      <url>https://centertbs.ru/team/eremin-ivan-konstantinovich/</url>
+      <description>Коксартроз тазобедренного сустава. Первичный и вторичный коксартроз. Асептический некроз головки бедренной кости. Выраженное разрушение и деформация тазобедренного сустава. Последствия травм тазобедренного сустава.</description>
+      <internal_id>eremin_ivan_konstantinovich</internal_id>
+      <first_name>Иван</first_name>
+      <surname>Ерёмин</surname>
+      <patronymic>Константинович</patronymic>
+      <experience_years>18</experience_years>
+      <picture>https://centertbs.ru/wp-content/uploads/2024/team/eremin-ivan-konstantinovich/photo-17-04-43.jpg</picture>
+      <career_start_date>2008-01-01</career_start_date>
+
+      <education>
+        <organization>Самарский военно-медицинский институт</organization>
+        <finish_year>2008</finish_year>
+        <type>Специалитет</type>
+        <specialization>Лечебное дело</specialization>
+      </education>
+
+      <education>
+        <organization>ФГУ ЦИТО им. Н.Н. Приорова</organization>
+        <finish_year>2011</finish_year>
+        <type>Ординатура</type>
+        <specialization>Травматология и ортопедия</specialization>
+      </education>
+
+      <education>
+        <organization>АНО дополнительного образования «Научно-образовательный медицинский центр»</organization>
+        <finish_year>2016</finish_year>
+        <type>Повышение квалификации</type>
+        <specialization>Эндопротезирование крупных суставов</specialization>
+      </education>
+
+      <job>
+        <organization>Городская поликлиника 39 Департамента здравоохранения города Москвы</organization>
+        <period_years>2010-2013</period_years>
+        <position>Врач травматолог-ортопед</position>
+      </job>
+
+      <job>
+        <organization>Городская клиническая больница 67</organization>
+        <period_years>2013-2016</period_years>
+        <position>Врач травматолог-ортопед</position>
+      </job>
+
+      <job>
+        <organization>Клиническая больница №1 МЕДСИ</organization>
+        <period_years>2016-2022</period_years>
+        <position>Заведующий отделением травматологии и ортопедии</position>
+      </job>
+
+      <job>
+        <organization>Клиника «Хадасса» в Москве</organization>
+        <period_years>2022-2022</period_years>
+        <position>Врач травматолог-ортопед</position>
+      </job>
+
+      <job>
+        <organization>Центр хирургии ТБС доктора Ерёмина</organization>
+        <period_years>2022-н.в.</period_years>
+        <position>Основатель и руководитель центра эндопротезирования тазобедренного сустава</position>
+      </job>
+
+      <job>
+        <organization>Многопрофильный медицинский центр «Атлас»</organization>
+        <period_years>2025-н.в.</period_years>
+        <position>Врач-хирург, врач-травматолог-ортопед</position>
+      </job>
+    </doctor>
+  </doctors>
+
+  <clinics>
+    <clinic id="clinic_centertbs_1">
+      <url>https://centertbs.ru/contacts/</url>
+      <picture>https://centertbs.ru/yml_logo_100x100.jpg</picture>
+      <name>Центр хирургии тазобедренного сустава доктора Еремина</name>
+      <city>Москва</city>
+      <address>Кременчугская ул., 3</address>
+      <email>callcenter@centertbs.ru</email>
+      <phone>+74995889094</phone>
+      <internal_id>centertbs_moscow_kremenchugskaya_3</internal_id>
+      <company_id>240609522427</company_id>
+    </clinic>
+  </clinics>
+
+  <services>
+    <service id="service_eremin_offline_consultation">
+      <name>Очная консультация ортопеда</name>
+      <description>Очная консультация врача: сбор анамнеза, общий осмотр и опрос пациента, пальпация и функциональные тесты, рекомендации по диагностике и возможным методам лечения.</description>
+      <internal_id>eremin_offline_consultation</internal_id>
+    </service>
+    <service id="service_eremin_online_consultation">
+      <name>Онлайн-консультация ортопеда</name>
+      <description>Онлайн-консультация врача: сбор анамнеза, опрос пациента, рекомендации по диагностике и обсуждение возможных методов лечения.</description>
+      <internal_id>eremin_online_consultation</internal_id>
+    </service>
+  </services>
+
+  <offers>
+    <offer id="offer_eremin_offline_consultation">
+      <url>https://centertbs.ru/team/eremin-ivan-konstantinovich/?utm_source=yandex_doctors&amp;utm_medium=feed&amp;utm_campaign=doctor_eremin&amp;utm_content=offline_consultation</url>
+      <online_schedule>false</online_schedule>
+      <oms>false</oms>
+      <appointment>true</appointment>
+      <price>
+        <base_price>15000</base_price>
+        <currency>RUR</currency>
+      </price>
+      <service id="service_eremin_offline_consultation"/>
+      <clinic id="clinic_centertbs_1">
+        <doctor id="doctor_eremin_1">
+          <speciality>ортопед</speciality>
+          <children_appointment>false</children_appointment>
+          <adult_appointment>true</adult_appointment>
+          <house_call>false</house_call>
+          <telemed>false</telemed>
+          <is_base_service>true</is_base_service>
+        </doctor>
+      </clinic>
+    </offer>
+
+    <offer id="offer_eremin_online_consultation">
+      <url>https://centertbs.ru/team/eremin-ivan-konstantinovich/?utm_source=yandex_doctors&amp;utm_medium=feed&amp;utm_campaign=doctor_eremin&amp;utm_content=online_consultation</url>
+      <online_schedule>false</online_schedule>
+      <oms>false</oms>
+      <appointment>true</appointment>
+      <price>
+        <base_price>10000</base_price>
+        <currency>RUR</currency>
+      </price>
+      <service id="service_eremin_online_consultation"/>
+      <clinic id="clinic_centertbs_1">
+        <doctor id="doctor_eremin_1">
+          <speciality>ортопед</speciality>
+          <children_appointment>false</children_appointment>
+          <adult_appointment>true</adult_appointment>
+          <house_call>false</house_call>
+          <telemed>true</telemed>
+          <is_base_service>false</is_base_service>
+        </doctor>
+      </clinic>
+    </offer>
+  </offers>
+</shop>

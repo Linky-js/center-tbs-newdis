@@ -35,3 +35,6 @@ docker compose run --rm --network center-tbs_default -v "%cd%":/var/www/html wor
 ## Что лежит в git
 
 В репозитории код темы, плагины, ядро WordPress и Docker-окружение. Не коммитятся дамп базы, `wp-config.php`, загрузки `wp-content/uploads`, кэш, логи и бэкапы.
+
+
+Ветка для верстки
